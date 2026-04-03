@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug battle.py",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/ex0/battle.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}

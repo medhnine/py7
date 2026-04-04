@@ -4,5 +4,5 @@ class Pyrodon(Creature):
     def __init__(self):
         super().__init__("Pyrodon", "Fire/Flying")
 
-    def attack(self):
-        return f"{self.name} uses Flame Burst!"
+    def attack(self, again=False):
+        return f"{self.name} uses Flamethrower"

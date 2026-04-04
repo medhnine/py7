@@ -1,6 +1,6 @@
 from ex0 import CreatureFactory
-from Shiftling import Shiftling
-from Morphagon import Morphagon
+from .Shiftling import Shiftling
+from .Morphagon import Morphagon
 
 class TransformCreatureFactory(CreatureFactory):
     

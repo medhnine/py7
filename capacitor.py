@@ -1,10 +1,10 @@
-import os
-import sys
+# import os
+# import sys
 
-sys.path.append(os.path.dirname(os.path.dirname(__file__)))
+# sys.path.append(os.path.dirname(os.path.dirname(__file__)))
 
-from HealingCreatureFactory import HealingCreatureFactory
-from TransformCreatureFactory import TransformCreatureFactory
+from ex1 import HealingCreatureFactory
+from ex1 import TransformCreatureFactory
 
 if __name__=="__main__":
     healing = HealingCreatureFactory()
@@ -29,6 +29,7 @@ if __name__=="__main__":
     print(f"{f1.describe()}")
     print(f"{f1.attack()}")
     print(f"{f1.transform()}")
+    print(f"{f1.attack(True)}")
     print(f"{f1.revert()}")
 
     print(" evolved:")
@@ -36,5 +37,6 @@ if __name__=="__main__":
     print(f"{f2.describe()}")
     print(f"{f2.attack()}")
     print(f"{f2.transform()}")
+    print(f"{f2.attack(True)}")
     print(f"{f2.revert()}")
 

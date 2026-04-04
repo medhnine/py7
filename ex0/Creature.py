@@ -6,7 +6,7 @@ class Creature(ABC):
         self.type = creature_type
 
     @abstractmethod
-    def attack(self):
+    def attack(self, again=False):
         pass
 
     def describe(self):

@@ -4,5 +4,5 @@ class Aquabub(Creature):
     def __init__(self):
         super().__init__("Aquabub", "Water")
 
-    def attack(self):
+    def attack(self, again=False):
         return f"{self.name} uses Water Gun!"

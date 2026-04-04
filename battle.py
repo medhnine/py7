@@ -1,7 +1,3 @@
-import os
-import sys
-
-sys.path.append(os.path.dirname(os.path.dirname(__file__)))
 
 from ex0 import FlameFactory, AquaFactory
 from ex0.CreatureFactory import CreatureFactory

@@ -1,11 +1,11 @@
 from ex0.Creature import Creature
-from HealCapability import HealCapability
+from .HealCapability import HealCapability
 
 class Bloomelle(Creature, HealCapability):
     def __init__(self):
         super().__init__("Bloomelle", "Grass/Fairy")
 
-    def attack(self):
+    def attack(self, again=False):
         return f"{self.name} uses Petal Dance!"
     
     def heal(self):
